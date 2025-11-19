@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100vw;
+    height: 10vh;
+    background-color: grey;
+    border: 1px solid red;
+}
+
+#img-termometro
+{
+    display: flex;
+    width: 80px;
+    height: auto;
+}
+
+ul {
+    display: flex;
+  list-style-type: none;
+  gap: 70px;
+}
+
+main
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 80vh;
+    background-color: grey;
+}
+
+.card-principal
+{
+    width: 600px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 50px;
+    margin: 10px;
+    box-shadow: 0 4px 8px red;
+    text-align: center; 
+}
+
+.card-botao button
+{
+    width: 120px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px 15px;
+    margin: 10px;
+    box-shadow: 0 4px 8px red;
+    border: none;
+    text-align: center;
+}
+
+footer
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100vw;
+    height: 10vh;
+    background-color: grey;
+    border: 1px solid red;
+}

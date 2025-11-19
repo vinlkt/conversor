@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter Celsius para Fahrenheit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+        <img src="./2100100.png" alt="" id="img-termometro">
+    <ul>
+        <li>Home</li>
+        <li>Contact</li>
+    </ul>
+</header>
+
+    <main>
+    <div class="card-principal">
+        <h1>Conversor de Celsius para Fahrenheit</h1>
+        
+        <input id="celsius" type="number" placeholder="Digite o °C">
+
+        <div class="card-botao">
+            <button onclick="converter()">Converter</button>
+        </div>
+
+        <div class="card-resultado">
+        <p id="resultado"></p>
+        </div>
+
+    </div>
+
+    </main>
+
+    <footer>
+        <h2>Celsius para Fahrenheit</h2>
+    </footer>
+
+    <script>
+        function converter(){
+            let celsius = document.getElementById("celsius").value;
+            
+            if (celsius === "") {
+                document.getElementById("resultado").innerText = "Digite uma temperatura!";
+                return;
+            }
+            
+            let fahrenheit = (celsius * 9/5) + 32;
+            
+            document.getElementById("resultado").innerText = `${celsius}°C equivale a ${fahrenheit.toFixed(2)}°F`;
+        }
+        </script>
+    
+</body>
+</html>
